@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 748 360" width="748" height="360" role="img" aria-labelledby="titulo legenda">
-<title id="titulo">Participacao nas avaliacoes por distribuidora</title>
-<desc id="legenda">Divisao das avaliacoes dentro do top 10 da base Steam. A Valve lidera, seguida por Ubisoft, Electronic Arts e Bethesda Softworks. Os valores nao representam vendas.</desc>
+<title id="titulo">Participação nas avaliações por distribuidora</title>
+<desc id="legenda">Divisão das avaliações dentro do top 10 da base Steam. A Valve lidera, seguida por Ubisoft, Electronic Arts e Bethesda Softworks. Os valores não representam vendas.</desc>
 <rect width="748" height="360" fill="#fff"/>
 <g font-family="Arial, sans-serif" fill="#15253b" font-size="14">
-  <text x="27" y="33" font-size="23" font-weight="700">Participacao nas avaliacoes por distribuidora</text>
-  <text x="28" y="56" fill="#495568">As dez maiores somas de avaliacoes na base da Steam</text>
+  <text x="27" y="33" font-size="23" font-weight="700">Participação nas avaliações por distribuidora</text>
+  <text x="28" y="56" fill="#495568">As dez maiores somas de avaliações na base da Steam</text>
   <path d="M178 189L178.00 80.00 A109 109 0 0 1 286.78 182.05Z" fill="#275b94" stroke="#fff" stroke-width="1.6"/>
   <path d="M178 189L286.78 182.05 A109 109 0 0 1 258.27 262.75Z" fill="#427aaf" stroke="#fff" stroke-width="1.6"/>
   <path d="M178 189L258.27 262.75 A109 109 0 0 1 186.28 297.69Z" fill="#6498be" stroke="#fff" stroke-width="1.6"/>
@@ -26,6 +26,6 @@
   <rect x="345" y="255" width="10" height="10" rx="1" fill="#858c9d"/><text x="364" y="265">CAPCOM Co., Ltd.</text><text x="718" y="265" font-weight="700" text-anchor="end">5,6%</text>
   <rect x="345" y="277" width="10" height="10" rx="1" fill="#ad7277"/><text x="364" y="287">CD PROJEKT RED</text><text x="718" y="287" font-weight="700" text-anchor="end">5,4%</text>
   <path d="M27 320H720" stroke="#d4dbe2"/>
-  <text x="27" y="342" fill="#495568" font-size="13">Percentuais sobre a soma de avaliacoes das dez distribuidoras do grafico.</text>
+  <text x="27" y="342" fill="#495568" font-size="13">Percentuais sobre a soma de avaliações das dez distribuidoras do gráfico.</text>
 </g>
 </svg>

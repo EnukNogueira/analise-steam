@@ -1,123 +1,28 @@
-# Análise de Dados: Mercado de Jogos da Steam
+# Análise de jogos da Steam
 
-Projeto de análise de dados utilizando um dataset de jogos da Steam, com foco em tratamento, análise exploratória e visualização de dados.
+Comecei com uma pergunta simples: quais distribuidoras e gêneros concentram mais avaliações na base? Antes de montar os gráficos, precisei acertar o formato das datas, limpar os preços e decidir o que fazer com os valores ausentes.
 
----
+## Da base bruta aos gráficos
 
-## Sobre o projeto
+1. [Limpeza e tratamento](limpeza_e_tratamento.ipynb): corrigi datas e preços, somei as avaliações positivas e negativas em `Total_de_Reviews` e exportei o CSV tratado. Depois de remover as datas que não consegui converter, ficaram **29.916 registros**.
+2. [Análise exploratória](analise.ipynb): comparei distribuidoras e gêneros por volume de avaliações e montei os gráficos em Matplotlib.
+3. [Notas do projeto](notas_de_projeto.md): deixei anotados os erros que encontrei e como resolvi cada um, incluindo o formato das datas e os símbolos na coluna de preço.
 
-O projeto começou como uma análise exploratória de um dataset bruto da Steam. Durante o desenvolvimento, os dados passaram por diferentes etapas de tratamento e validação para corrigir inconsistências e preparar as informações para análise.
+## O que a análise mede
 
-Atualmente, o projeto está sendo revisado e ampliado com novas análises e um dashboard desenvolvido no Power BI.
+A base não informa quantas cópias foram vendidas nem o faturamento. Mesmo quando uma anotação antiga fala em “vendas” ou “lucro”, os gráficos do notebook somam **avaliações**, não receita. Também usei valores de preenchimento para alguns campos ausentes; eles são convenções da limpeza, não informações confirmadas sobre os jogos.
 
----
+## Para abrir ou rodar
 
-## Estrutura do projeto
+Os notebooks podem ser lidos aqui no GitHub com as saídas já salvas. Para rodar localmente com Python:
 
-```text
-analise-steam/
-├── SteamGames.csv                  # Dataset bruto original
-├── SteamGames_clean.csv            # Dataset tratado
-├── limpeza_e_tratamento.ipynb      # Limpeza e tratamento dos dados
-├── analise.ipynb                   # Análise exploratória
-├── notas_de_projeto.md             # Anotações e decisões técnicas
-└── README.md                       # Documentação do projeto
+```bash
+python -m pip install pandas numpy matplotlib notebook
+jupyter notebook
 ```
 
----
+Rode primeiro `limpeza_e_tratamento.ipynb` para gerar `SteamGames_clean.csv`, ou use o CSV tratado que já está no repositório. Antes de rodar `analise.ipynb`, ajuste a variável `caminho` na primeira célula de código para `"SteamGames_clean.csv"` se os arquivos estiverem na mesma pasta. O caminho publicado é da minha máquina.
 
-## Tecnologias utilizadas
+**Power BI:** estou usando o CSV tratado como base para um painel. O arquivo do painel ainda não está publicado neste repositório.
 
-* **Python**
-* **Pandas** — tratamento e análise dos dados
-* **Matplotlib** — visualização de dados
-* **Jupyter Notebook** — análise e documentação
-* **Power BI** — criação do dashboard
-
----
-
-## Etapas do projeto
-
-### 1. Tratamento dos dados
-
-* [x] Tratamento de valores ausentes
-* [x] Correção de inconsistências nos dados
-* [x] Tratamento da coluna de preços
-* [x] Padronização dos tipos de dados
-* [x] Remoção de colunas sem utilidade para a análise
-* [x] Criação da métrica `TotalReviews`
-* [x] Geração do dataset tratado `SteamGames_clean.csv`
-
-### 2. Análise exploratória
-
-* [x] Análise da distribuição de preços
-* [x] Análise de avaliações positivas e negativas
-* [x] Análise de `TotalReviews`
-* [x] Ranking de publishers
-* [x] Análise por gênero
-* [ ] Novas análises e aprofundamento dos insights
-
-### 3. Power BI
-
-* [x] Importação do dataset tratado
-* [x] Tratamento complementar dos dados
-* [x] Correção da escala dos preços
-* [ ] Criação do dashboard
-* [ ] Organização e refinamento dos visuais
-* [ ] Revisão final do dashboard
-
-### 4. Revisão da análise
-
-Após a conclusão do dashboard, o projeto será revisitado no Jupyter Notebook para aprofundar as análises e explorar novos padrões encontrados nos dados.
-
-* [ ] Revisar a análise exploratória
-* [ ] Criar novas análises
-* [ ] Explorar relações entre preço, avaliações e popularidade
-* [ ] Analisar diferenças entre gêneros
-* [ ] Analisar desempenho das publishers
-* [ ] Revisar e documentar os principais insights
-
-### 5. Documentação e publicação
-
-* [x] Atualizar o README
-* [ ] Documentar as decisões e alterações realizadas no projeto
-* [ ] Organizar os arquivos finais
-* [ ] Atualizar o projeto no GitHub
-* [ ] Publicar a versão revisada no LinkedIn
-
----
-
-## Sobre a métrica `TotalReviews`
-
-O dataset não disponibiliza o número real de unidades vendidas pelos jogos.
-
-Por isso, o projeto não trata o número de avaliações como vendas. A métrica `TotalReviews` é calculada pela soma das avaliações positivas e negativas:
-
-```python
-df_steam['TotalReviews'] = (
-    df_steam['PositiveReview'] + df_steam['NegativeReview']
-)
-```
-
-Essa métrica é utilizada como um indicador de **popularidade e engajamento**, e não como uma estimativa oficial de vendas.
-
----
-
-## Dashboard
-
-O projeto contará com um dashboard desenvolvido no Power BI para apresentar os principais indicadores e insights encontrados durante a análise.
-
-**Status:** Em desenvolvimento.
-
----
-
-## Autor
-
-**Enuk Nogueira**
-
-Estudante de Big Data e Inteligência Analítica com foco em Dados, Python e Machine Learning.
-
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/enuknogueira/)
-
-[![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/EnukNogueira)
-
+Enuk Nogueira · [LinkedIn](https://www.linkedin.com/in/enuknogueira/)

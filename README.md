@@ -12,6 +12,8 @@ Comecei com uma pergunta simples: quais distribuidoras e gêneros concentram mai
 
 A base não informa quantas cópias foram vendidas nem o faturamento. Mesmo quando uma anotação antiga fala em “vendas” ou “lucro”, os gráficos do notebook somam **avaliações**, não receita. Também usei valores de preenchimento para alguns campos ausentes; eles são convenções da limpeza, não informações confirmadas sobre os jogos.
 
+![Participação nas avaliações entre as dez distribuidoras com mais avaliações](grafico-avaliacoes.svg)
+
 ## Para abrir ou rodar
 
 Os notebooks podem ser lidos aqui no GitHub com as saídas já salvas. Para rodar localmente com Python:
@@ -21,7 +23,7 @@ python -m pip install pandas numpy matplotlib notebook
 jupyter notebook
 ```
 
-Rode primeiro `limpeza_e_tratamento.ipynb` para gerar `SteamGames_clean.csv`, ou use o CSV tratado que já está no repositório. Abra `analise.ipynb` a partir da pasta do projeto para que o notebook encontre o arquivo.
+Rode primeiro `limpeza_e_tratamento.ipynb` para gerar `SteamGames_clean.csv`, ou use o CSV tratado que já está no repositório. Abra `analise.ipynb` a partir da pasta do projeto para que o notebook encontre o arquivo. O CSV tratado publicado ainda traz a coluna `VendasEstimadas`; o notebook aceita os dois nomes. Os valores são a soma das avaliações positivas e negativas.
 
 **Power BI:** estou usando o CSV tratado como base para um painel. O arquivo do painel ainda não está publicado neste repositório.
 

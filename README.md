@@ -21,7 +21,7 @@ python -m pip install pandas numpy matplotlib notebook
 jupyter notebook
 ```
 
-Rode primeiro `limpeza_e_tratamento.ipynb` para gerar `SteamGames_clean.csv`, ou use o CSV tratado que já está no repositório. Antes de rodar `analise.ipynb`, ajuste a variável `caminho` na primeira célula de código para `"SteamGames_clean.csv"` se os arquivos estiverem na mesma pasta. O caminho publicado é da minha máquina.
+Rode primeiro `limpeza_e_tratamento.ipynb` para gerar `SteamGames_clean.csv`, ou use o CSV tratado que já está no repositório. Abra `analise.ipynb` a partir da pasta do projeto para que o notebook encontre o arquivo.
 
 **Power BI:** estou usando o CSV tratado como base para um painel. O arquivo do painel ainda não está publicado neste repositório.
 

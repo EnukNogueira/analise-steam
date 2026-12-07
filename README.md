@@ -12,7 +12,7 @@ Comecei com uma pergunta simples: quais distribuidoras e gêneros concentram mai
 
 A base não informa quantas cópias foram vendidas nem o faturamento. Mesmo quando uma anotação antiga fala em “vendas” ou “lucro”, os gráficos do notebook somam **avaliações**, não receita. Também usei valores de preenchimento para alguns campos ausentes; eles são convenções da limpeza, não informações confirmadas sobre os jogos.
 
-![Participação nas avaliações entre as dez distribuidoras com mais avaliações](grafico-avaliacoes.svg)
+![Participação nas avaliações entre as dez distribuidoras com mais avaliações](participacao-avaliacoes.svg)
 
 ## Para abrir ou rodar
 
